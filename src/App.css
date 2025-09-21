@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*
+{
+  font-family: "Roboto Condensed", sans-serif;
+}
+body
+{
+  padding: 0;
+  margin: 0;
+  background-color: #2f3640;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container
+{
+  width: 350px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.input-container
+{
+  display: flex;
+  width: 100%;
+  align-items: center;
+  border: 2px solid #70f6e3;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.city-input
+{
+  flex: 1;
+  height: 30px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  padding: 10px;
+}
+.search-icon
+{
+  padding: 10px;
+  height: 30px;
+  cursor: pointer;
+}
+.search-icon img
+{
+  margin-top: 5px;
+  margin-right: 5px;
+  height: 16px;
+  width: 16px;
+}
+.image
+{
+  text-align: center;
+  height: 150px;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+/* .image img */
+.temp, .location, .country
+{
+  margin-top: 5px;
+  font-size: 30px;
+  color: #333;
+  text-transform: uppercase;
+  text-align: center;
+}
+.temp
+{
+  font-weight: 500;
+}
+.location
+{
+  color: #ffbc00;
+  font-weight: 400;
+  font-size: 40px;
+}
+.country
+{
+  font-size: 18px;
+  font-weight: 500;
+  color: #888;
+}
+.cord
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  text-align: center;
+}
+.cord div
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+.cord div span
+{
+  font-size: 14px;
+}
+.cord div span:nth-child(2), .humidity-percent, .wind-percent
+{
+  font-size: 18px;
+  font-weight: bold;
+  color: #666;
+  padding-top: 5px;
+}
+/* .data-container .element img
+{
+  height: 64px;
+  width: 64px;
+} */
+.data-container
+{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 50px;
+}
+.element
+{
+  text-align: center;
+}
+.icon
+{
+  height: 32px;
+  width: 32px;
+}
+.text
+{
+  font-size: 12px;
+  color: #888;
+}
+.copyright
+{
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+}
+.city-not-found, .loading-message, .error-message
+{
+  margin-top: 10px;
+  color: #888;
+  font-size: 25px;
+  font-weight: 500;
+  text-align: center;
+}
